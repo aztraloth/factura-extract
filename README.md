@@ -1,5 +1,7 @@
 # factura-extract
 
+[![CI](https://github.com/aztraloth/factura-extract/actions/workflows/ci.yml/badge.svg)](https://github.com/aztraloth/factura-extract/actions/workflows/ci.yml)
+
 Turn invoices and payment receipts (PDF) into a clean table, **offline**.
 
 A small, deterministic extractor: it reads the text layer of the PDF, applies
